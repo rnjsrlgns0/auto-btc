@@ -1,0 +1,39 @@
+{
+  "name": "auto-btc",
+  "owner": {
+    "name": "kownkihoon"
+  },
+  "metadata": {
+    "description": "Binance + Upbit 암호화폐 자동매매 플러그인 - 시세 조회, 포트폴리오, 주문, 전략, 리스크, WebSocket",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "crypto-trading",
+      "description": "암호화폐 자동매매 - 시세 조회, 포트폴리오 관리, 주문 실행, 전략 관리, 리스크 관리, WebSocket 스트리밍",
+      "source": "./plugins/crypto-trading",
+      "strict": true,
+      "skills": [
+        "./skills/crypto-price",
+        "./skills/crypto-portfolio",
+        "./skills/crypto-trade",
+        "./skills/crypto-strategy",
+        "./skills/crypto-risk",
+        "./skills/crypto-websocket",
+        "./skills/crypto-rebalance"
+      ],
+      "commands": [
+        "./commands/auto-trade.md",
+        "./commands/daily-report.md",
+        "./commands/risk-overview.md",
+        "./commands/team-trade.md"
+      ],
+      "agents": [
+        "./agents/analyst.md",
+        "./agents/scout.md",
+        "./agents/treasurer.md",
+        "./agents/guardian.md"
+      ]
+    }
+  ]
+}
