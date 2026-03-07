@@ -1,0 +1,711 @@
+2026-03-03 14:55:52,016 [INFO] === 가격 모니터링 시작 ===
+2026-03-03 14:55:52,016 [INFO] 대상: ['KRW-BTC', 'KRW-ETH', 'KRW-XRP']
+2026-03-03 14:55:52,016 [INFO] 조회 간격: 5초 | status 갱신: 300초 | 알림 임계값: 3.0%
+2026-03-03 14:55:52,016 [INFO] 초기 가격 수집 중...
+2026-03-03 14:55:52,096 [INFO] 시작가: KRW-BTC: 99,459,000, KRW-ETH: 2,917,000, KRW-XRP: 1,997
+2026-03-03 14:55:52,100 [INFO] status.json 갱신 완료
+2026-03-03 15:00:56,629 [INFO] status.json 갱신 완료
+2026-03-03 15:10:20,886 [INFO] status.json 갱신 완료
+2026-03-03 15:24:47,723 [INFO] status.json 갱신 완료
+2026-03-03 15:45:27,648 [INFO] status.json 갱신 완료
+2026-03-03 16:01:51,887 [INFO] status.json 갱신 완료
+2026-03-03 16:15:59,471 [INFO] status.json 갱신 완료
+2026-03-03 16:33:12,487 [INFO] status.json 갱신 완료
+2026-03-03 16:48:22,212 [INFO] status.json 갱신 완료
+2026-03-03 17:06:17,392 [INFO] status.json 갱신 완료
+2026-03-03 17:23:15,140 [INFO] status.json 갱신 완료
+2026-03-03 17:30:45,863 [INFO] status.json 갱신 완료
+2026-03-03 17:48:07,895 [INFO] status.json 갱신 완료
+2026-03-03 18:06:06,037 [INFO] status.json 갱신 완료
+2026-03-03 18:18:01,501 [INFO] status.json 갱신 완료
+2026-03-03 18:31:42,969 [INFO] status.json 갱신 완료
+2026-03-03 18:53:14,819 [INFO] status.json 갱신 완료
+2026-03-03 19:09:44,521 [INFO] status.json 갱신 완료
+2026-03-03 19:17:20,221 [INFO] status.json 갱신 완료
+2026-03-03 19:32:45,113 [INFO] status.json 갱신 완료
+2026-03-03 19:48:56,373 [INFO] status.json 갱신 완료
+2026-03-03 20:05:32,087 [INFO] status.json 갱신 완료
+2026-03-03 20:28:00,602 [INFO] status.json 갱신 완료
+2026-03-03 20:33:46,129 [INFO] status.json 갱신 완료
+2026-03-03 20:48:35,564 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-03 21:34:53,750 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-03 21:35:28,816 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-03 22:02:25,769 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-03 22:02:41,474 [INFO] status.json 갱신 완료
+2026-03-03 22:19:39,335 [INFO] status.json 갱신 완료
+2026-03-03 22:29:00,931 [INFO] status.json 갱신 완료
+2026-03-03 22:35:43,246 [INFO] status.json 갱신 완료
+2026-03-03 22:52:25,659 [INFO] status.json 갱신 완료
+2026-03-03 23:00:28,836 [INFO] status.json 갱신 완료
+2026-03-03 23:16:53,017 [INFO] status.json 갱신 완료
+2026-03-03 23:35:25,260 [INFO] status.json 갱신 완료
+2026-03-03 23:54:37,588 [INFO] status.json 갱신 완료
+2026-03-04 00:09:43,235 [INFO] status.json 갱신 완료
+2026-03-04 00:25:50,304 [INFO] status.json 갱신 완료
+2026-03-04 00:36:47,260 [INFO] status.json 갱신 완료
+2026-03-04 00:53:23,160 [INFO] status.json 갱신 완료
+2026-03-04 01:08:55,286 [INFO] status.json 갱신 완료
+2026-03-04 01:25:56,020 [INFO] status.json 갱신 완료
+2026-03-04 01:37:43,364 [INFO] status.json 갱신 완료
+2026-03-04 01:54:09,138 [INFO] status.json 갱신 완료
+2026-03-04 02:09:40,175 [INFO] status.json 갱신 완료
+2026-03-04 02:29:19,461 [INFO] status.json 갱신 완료
+2026-03-04 02:38:43,376 [INFO] status.json 갱신 완료
+2026-03-04 02:56:57,500 [INFO] status.json 갱신 완료
+2026-03-04 03:14:19,613 [INFO] status.json 갱신 완료
+2026-03-04 03:29:49,247 [INFO] status.json 갱신 완료
+2026-03-04 03:39:45,071 [INFO] status.json 갱신 완료
+2026-03-04 03:57:32,509 [INFO] status.json 갱신 완료
+2026-03-04 04:14:15,259 [INFO] status.json 갱신 완료
+2026-03-04 04:29:27,073 [INFO] status.json 갱신 완료
+2026-03-04 04:40:46,976 [INFO] status.json 갱신 완료
+2026-03-04 04:56:38,959 [INFO] status.json 갱신 완료
+2026-03-04 05:14:12,851 [INFO] status.json 갱신 완료
+2026-03-04 05:32:03,845 [INFO] status.json 갱신 완료
+2026-03-04 05:41:44,733 [INFO] status.json 갱신 완료
+2026-03-04 05:59:00,335 [INFO] status.json 갱신 완료
+2026-03-04 06:15:09,113 [INFO] status.json 갱신 완료
+2026-03-04 06:32:02,932 [INFO] status.json 갱신 완료
+2026-03-04 06:42:43,702 [INFO] status.json 갱신 완료
+2026-03-04 07:02:09,996 [INFO] status.json 갱신 완료
+2026-03-04 07:20:10,380 [INFO] status.json 갱신 완료
+2026-03-04 07:38:04,114 [INFO] status.json 갱신 완료
+2026-03-04 07:43:47,985 [INFO] status.json 갱신 완료
+2026-03-04 08:01:03,556 [INFO] status.json 갱신 완료
+2026-03-04 08:07:28,042 [INFO] status.json 갱신 완료
+2026-03-04 08:25:37,721 [INFO] status.json 갱신 완료
+2026-03-04 08:42:35,475 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 08:45:03,598 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:16:29,421 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:17:12,084 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:17:47,140 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:18:28,602 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:19:11,347 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:19:53,428 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:20:28,541 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:21:11,326 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:21:52,895 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:22:35,516 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:23:10,658 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:23:53,373 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:24:33,855 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:25:16,400 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:25:51,552 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:26:33,373 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:27:15,742 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:27:57,813 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:28:32,837 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:29:15,438 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:29:58,325 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:30:40,773 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:31:15,812 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:31:56,380 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:32:38,561 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:33:20,287 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:33:55,319 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:34:38,011 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:35:20,361 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:36:03,004 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:36:38,045 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:46:09,393 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:46:52,033 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:47:27,098 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:48:09,275 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:48:51,569 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:49:33,815 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:50:08,874 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:50:50,958 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:51:33,757 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:52:15,673 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:52:50,814 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:53:32,802 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:54:13,253 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:56:13,638 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 09:56:21,556 [INFO] status.json 갱신 완료
+2026-03-04 10:13:54,685 [INFO] status.json 갱신 완료
+2026-03-04 10:23:44,845 [INFO] status.json 갱신 완료
+2026-03-04 10:40:40,594 [INFO] status.json 갱신 완료
+2026-03-04 10:46:47,581 [INFO] status.json 갱신 완료
+2026-03-04 11:20:59,589 [INFO] status.json 갱신 완료
+2026-03-04 11:38:18,629 [INFO] status.json 갱신 완료
+2026-03-04 11:47:46,748 [INFO] status.json 갱신 완료
+2026-03-04 12:06:37,663 [INFO] status.json 갱신 완료
+2026-03-04 12:23:38,001 [INFO] status.json 갱신 완료
+2026-03-04 12:41:25,761 [INFO] status.json 갱신 완료
+2026-03-04 12:48:48,697 [INFO] status.json 갱신 완료
+2026-03-04 13:02:30,492 [INFO] status.json 갱신 완료
+2026-03-04 13:22:02,189 [INFO] status.json 갱신 완료
+2026-03-04 13:38:05,897 [INFO] status.json 갱신 완료
+2026-03-04 13:49:46,707 [INFO] status.json 갱신 완료
+2026-03-04 13:56:48,971 [INFO] status.json 갱신 완료
+2026-03-04 14:14:09,728 [INFO] status.json 갱신 완료
+2026-03-04 14:30:41,881 [INFO] status.json 갱신 완료
+2026-03-04 14:35:42,978 [INFO] status.json 갱신 완료
+2026-03-04 14:53:23,731 [INFO] status.json 갱신 완료
+2026-03-04 14:58:42,351 [INFO] status.json 갱신 완료
+2026-03-04 15:09:55,758 [INFO] status.json 갱신 완료
+2026-03-04 15:27:16,616 [INFO] status.json 갱신 완료
+2026-03-04 15:48:59,744 [INFO] status.json 갱신 완료
+2026-03-04 16:08:08,837 [INFO] status.json 갱신 완료
+2026-03-04 16:14:22,443 [INFO] status.json 갱신 완료
+2026-03-04 16:32:18,376 [INFO] status.json 갱신 완료
+2026-03-04 16:49:06,929 [INFO] status.json 갱신 완료
+2026-03-04 17:09:46,946 [INFO] status.json 갱신 완료
+2026-03-04 17:26:37,716 [INFO] status.json 갱신 완료
+2026-03-04 17:43:23,549 [INFO] status.json 갱신 완료
+2026-03-04 17:54:25,104 [WARNING] [2026-03-04T17:54:25.103985] KRW-BTC 🚀 급등 +3.81% | 기준가: 99,459,000 → 현재가: 103,251,000
+2026-03-04 17:54:25,105 [INFO] status.json 갱신 완료
+2026-03-04 18:10:40,191 [WARNING] [2026-03-04T18:10:40.191087] KRW-ETH 🚀 급등 +3.26% | 기준가: 2,917,000 → 현재가: 3,012,000
+2026-03-04 18:10:40,191 [INFO] status.json 갱신 완료
+2026-03-04 18:29:13,467 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 18:45:28,710 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 18:55:42,828 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 18:57:10,889 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 18:57:45,898 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 19:01:18,731 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NewConnectionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to establish a new connection: [Errno 51] Network is unreachable"))
+2026-03-04 19:01:23,920 [WARNING] [2026-03-04T19:01:23.920162] KRW-XRP 🚀 급등 +3.36% | 기준가: 1,997 → 현재가: 2,064
+2026-03-04 19:01:23,920 [INFO] status.json 갱신 완료
+2026-03-04 19:06:25,062 [INFO] status.json 갱신 완료
+2026-03-04 19:11:25,695 [INFO] status.json 갱신 완료
+2026-03-04 19:16:30,702 [INFO] status.json 갱신 완료
+2026-03-04 19:21:31,728 [INFO] status.json 갱신 완료
+2026-03-04 19:26:33,276 [INFO] status.json 갱신 완료
+2026-03-04 19:31:33,461 [INFO] status.json 갱신 완료
+2026-03-04 19:36:34,220 [INFO] status.json 갱신 완료
+2026-03-04 19:41:39,283 [INFO] status.json 갱신 완료
+2026-03-04 19:46:40,390 [INFO] status.json 갱신 완료
+2026-03-04 19:51:40,493 [INFO] status.json 갱신 완료
+2026-03-04 19:56:41,325 [INFO] status.json 갱신 완료
+2026-03-04 20:01:42,922 [INFO] status.json 갱신 완료
+2026-03-04 20:06:43,395 [INFO] status.json 갱신 완료
+2026-03-04 20:11:48,385 [INFO] status.json 갱신 완료
+2026-03-04 20:16:48,836 [INFO] status.json 갱신 완료
+2026-03-04 20:21:53,553 [INFO] status.json 갱신 완료
+2026-03-04 20:26:54,407 [INFO] status.json 갱신 완료
+2026-03-04 20:31:55,302 [INFO] status.json 갱신 완료
+2026-03-04 20:36:56,412 [INFO] status.json 갱신 완료
+2026-03-04 20:41:56,640 [INFO] status.json 갱신 완료
+2026-03-04 20:46:57,041 [INFO] status.json 갱신 완료
+2026-03-04 20:53:12,961 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NewConnectionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to establish a new connection: [Errno 51] Network is unreachable"))
+2026-03-04 20:53:48,120 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 21:26:01,482 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 21:58:38,248 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-04 22:05:19,716 [INFO] status.json 갱신 완료
+2026-03-04 22:23:26,478 [INFO] status.json 갱신 완료
+2026-03-04 22:29:12,783 [INFO] status.json 갱신 완료
+2026-03-04 22:47:50,397 [INFO] status.json 갱신 완료
+2026-03-04 23:07:18,286 [INFO] status.json 갱신 완료
+2026-03-04 23:12:47,660 [INFO] status.json 갱신 완료
+2026-03-04 23:20:14,859 [INFO] status.json 갱신 완료
+2026-03-04 23:37:07,233 [INFO] status.json 갱신 완료
+2026-03-04 23:50:33,303 [INFO] status.json 갱신 완료
+2026-03-05 00:08:16,175 [INFO] status.json 갱신 완료
+2026-03-05 00:26:02,294 [INFO] status.json 갱신 완료
+2026-03-05 00:40:50,360 [INFO] status.json 갱신 완료
+2026-03-05 00:51:33,532 [WARNING] [2026-03-05T00:51:33.532130] KRW-ETH 🚀 급등 +3.15% | 기준가: 3,012,000 → 현재가: 3,107,000
+2026-03-05 00:51:33,533 [INFO] status.json 갱신 완료
+2026-03-05 01:08:29,245 [INFO] status.json 갱신 완료
+2026-03-05 01:23:57,248 [INFO] status.json 갱신 완료
+2026-03-05 01:39:42,274 [INFO] status.json 갱신 완료
+2026-03-05 01:52:33,375 [INFO] status.json 갱신 완료
+2026-03-05 02:10:50,375 [WARNING] [2026-03-05T02:10:50.374972] KRW-BTC 🚀 급등 +3.31% | 기준가: 103,251,000 → 현재가: 106,665,000
+2026-03-05 02:10:50,375 [INFO] status.json 갱신 완료
+2026-03-05 02:26:19,490 [INFO] status.json 갱신 완료
+2026-03-05 02:44:17,322 [INFO] status.json 갱신 완료
+2026-03-05 02:53:33,325 [INFO] status.json 갱신 완료
+2026-03-05 03:09:58,156 [INFO] status.json 갱신 완료
+2026-03-05 03:27:23,080 [INFO] status.json 갱신 완료
+2026-03-05 03:43:57,854 [INFO] status.json 갱신 완료
+2026-03-05 03:54:35,839 [INFO] status.json 갱신 완료
+2026-03-05 04:13:37,309 [INFO] status.json 갱신 완료
+2026-03-05 04:31:15,277 [INFO] status.json 갱신 완료
+2026-03-05 04:47:22,145 [INFO] status.json 갱신 완료
+2026-03-05 04:55:34,970 [INFO] status.json 갱신 완료
+2026-03-05 05:13:35,677 [INFO] status.json 갱신 완료
+2026-03-05 05:21:54,194 [INFO] status.json 갱신 완료
+2026-03-05 05:37:55,384 [INFO] status.json 갱신 완료
+2026-03-05 05:55:18,607 [INFO] status.json 갱신 완료
+2026-03-05 06:12:23,407 [INFO] status.json 갱신 완료
+2026-03-05 06:28:13,536 [INFO] status.json 갱신 완료
+2026-03-05 06:45:55,449 [INFO] status.json 갱신 완료
+2026-03-05 06:57:33,523 [INFO] status.json 갱신 완료
+2026-03-05 07:14:28,273 [INFO] status.json 갱신 완료
+2026-03-05 07:23:47,059 [INFO] status.json 갱신 완료
+2026-03-05 07:28:48,597 [INFO] status.json 갱신 완료
+2026-03-05 07:33:48,732 [INFO] status.json 갱신 완료
+2026-03-05 07:38:50,049 [INFO] status.json 갱신 완료
+2026-03-05 07:43:50,984 [INFO] status.json 갱신 완료
+2026-03-05 07:48:51,863 [INFO] status.json 갱신 완료
+2026-03-05 07:53:52,479 [INFO] status.json 갱신 완료
+2026-03-05 07:58:53,439 [INFO] status.json 갱신 완료
+2026-03-05 08:03:54,238 [INFO] status.json 갱신 완료
+2026-03-05 08:08:55,235 [INFO] status.json 갱신 완료
+2026-03-05 08:22:08,891 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-05 08:24:43,412 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-05 08:36:23,351 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-05 08:36:58,364 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-05 09:38:43,099 [INFO] status.json 갱신 완료
+2026-03-05 10:11:43,609 [INFO] status.json 갱신 완료
+2026-03-05 10:28:06,615 [INFO] status.json 갱신 완료
+2026-03-05 10:45:03,472 [INFO] status.json 갱신 완료
+2026-03-05 11:01:56,682 [INFO] status.json 갱신 완료
+2026-03-05 11:12:44,540 [INFO] status.json 갱신 완료
+2026-03-05 11:23:01,744 [INFO] status.json 갱신 완료
+2026-03-05 11:41:07,714 [INFO] status.json 갱신 완료
+2026-03-05 11:51:12,075 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Read timed out.
+2026-03-05 11:51:17,194 [INFO] status.json 갱신 완료
+2026-03-05 12:08:49,776 [INFO] status.json 갱신 완료
+2026-03-05 12:13:52,604 [INFO] status.json 갱신 완료
+2026-03-05 12:29:33,422 [INFO] status.json 갱신 완료
+2026-03-05 12:47:35,177 [INFO] status.json 갱신 완료
+2026-03-05 12:55:16,927 [INFO] status.json 갱신 완료
+2026-03-05 13:14:44,554 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-05 13:14:49,680 [INFO] status.json 갱신 완료
+2026-03-05 13:24:59,989 [INFO] status.json 갱신 완료
+2026-03-05 13:35:48,386 [INFO] status.json 갱신 완료
+2026-03-05 13:53:27,748 [INFO] status.json 갱신 완료
+2026-03-05 14:12:00,375 [INFO] status.json 갱신 완료
+2026-03-05 14:31:56,308 [INFO] status.json 갱신 완료
+2026-03-05 14:47:22,078 [INFO] status.json 갱신 완료
+2026-03-05 15:05:24,997 [INFO] status.json 갱신 완료
+2026-03-05 15:16:44,759 [INFO] status.json 갱신 완료
+2026-03-05 15:32:38,915 [INFO] status.json 갱신 완료
+2026-03-05 15:46:42,136 [INFO] status.json 갱신 완료
+2026-03-05 16:05:17,911 [INFO] status.json 갱신 완료
+2026-03-05 16:17:46,624 [INFO] status.json 갱신 완료
+2026-03-05 16:36:26,285 [INFO] status.json 갱신 완료
+2026-03-05 16:52:11,264 [INFO] status.json 갱신 완료
+2026-03-05 17:09:26,055 [INFO] status.json 갱신 완료
+2026-03-05 17:18:45,847 [INFO] status.json 갱신 완료
+2026-03-05 17:36:33,869 [INFO] status.json 갱신 완료
+2026-03-05 17:52:26,925 [INFO] status.json 갱신 완료
+2026-03-05 18:09:47,879 [INFO] status.json 갱신 완료
+2026-03-05 18:19:44,903 [INFO] status.json 갱신 완료
+2026-03-05 18:37:54,357 [INFO] status.json 갱신 완료
+2026-03-05 18:54:05,096 [INFO] status.json 갱신 완료
+2026-03-05 19:11:14,900 [INFO] status.json 갱신 완료
+2026-03-05 19:20:47,432 [INFO] status.json 갱신 완료
+2026-03-05 19:29:34,287 [INFO] status.json 갱신 완료
+2026-03-05 19:36:02,390 [INFO] status.json 갱신 완료
+2026-03-05 19:53:29,921 [INFO] status.json 갱신 완료
+2026-03-05 20:10:37,674 [INFO] status.json 갱신 완료
+2026-03-05 20:21:47,351 [INFO] status.json 갱신 완료
+2026-03-05 20:40:02,479 [INFO] status.json 갱신 완료
+2026-03-05 20:57:18,238 [INFO] status.json 갱신 완료
+2026-03-05 21:12:32,957 [INFO] status.json 갱신 완료
+2026-03-05 21:13:07,702 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NewConnectionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to establish a new connection: [Errno 51] Network is unreachable"))
+2026-03-05 21:13:12,724 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NewConnectionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to establish a new connection: [Errno 51] Network is unreachable"))
+2026-03-05 21:13:17,747 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NewConnectionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to establish a new connection: [Errno 51] Network is unreachable"))
+2026-03-05 21:13:22,768 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NewConnectionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to establish a new connection: [Errno 51] Network is unreachable"))
+2026-03-05 21:22:53,749 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-05 21:23:28,760 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-05 21:40:53,561 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-05 21:41:31,018 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-05 21:58:27,815 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-05 22:24:12,320 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-05 22:42:43,059 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-05 22:43:18,076 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-05 22:44:00,243 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-05 23:01:42,037 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NewConnectionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to establish a new connection: [Errno 51] Network is unreachable"))
+2026-03-05 23:01:48,163 [INFO] status.json 갱신 완료
+2026-03-05 23:07:49,391 [INFO] status.json 갱신 완료
+2026-03-05 23:24:37,236 [INFO] status.json 갱신 완료
+2026-03-05 23:29:39,615 [INFO] status.json 갱신 완료
+2026-03-05 23:34:40,981 [INFO] status.json 갱신 완료
+2026-03-05 23:39:41,487 [INFO] status.json 갱신 완료
+2026-03-05 23:44:44,194 [INFO] status.json 갱신 완료
+2026-03-05 23:49:44,672 [INFO] status.json 갱신 완료
+2026-03-05 23:54:45,833 [INFO] status.json 갱신 완료
+2026-03-05 23:59:46,261 [INFO] status.json 갱신 완료
+2026-03-06 00:04:47,521 [INFO] status.json 갱신 완료
+2026-03-06 00:09:47,797 [INFO] status.json 갱신 완료
+2026-03-06 00:14:48,224 [INFO] status.json 갱신 완료
+2026-03-06 00:19:48,584 [INFO] status.json 갱신 완료
+2026-03-06 00:24:49,168 [INFO] status.json 갱신 완료
+2026-03-06 00:29:49,553 [INFO] status.json 갱신 완료
+2026-03-06 00:34:50,249 [INFO] status.json 갱신 완료
+2026-03-06 00:39:50,597 [INFO] status.json 갱신 완료
+2026-03-06 00:44:51,275 [INFO] status.json 갱신 완료
+2026-03-06 00:49:51,781 [INFO] status.json 갱신 완료
+2026-03-06 00:54:54,069 [INFO] status.json 갱신 완료
+2026-03-06 00:59:55,194 [INFO] status.json 갱신 완료
+2026-03-06 01:04:55,804 [INFO] status.json 갱신 완료
+2026-03-06 01:09:57,619 [INFO] status.json 갱신 완료
+2026-03-06 01:14:59,370 [INFO] status.json 갱신 완료
+2026-03-06 01:20:00,626 [INFO] status.json 갱신 완료
+2026-03-06 01:25:01,454 [INFO] status.json 갱신 완료
+2026-03-06 01:30:02,104 [INFO] status.json 갱신 완료
+2026-03-06 01:35:02,603 [INFO] status.json 갱신 완료
+2026-03-06 01:40:02,900 [INFO] status.json 갱신 완료
+2026-03-06 01:45:02,958 [INFO] status.json 갱신 완료
+2026-03-06 01:50:03,627 [INFO] status.json 갱신 완료
+2026-03-06 01:55:04,302 [INFO] status.json 갱신 완료
+2026-03-06 02:00:05,200 [INFO] status.json 갱신 완료
+2026-03-06 02:05:05,589 [INFO] status.json 갱신 완료
+2026-03-06 02:10:05,924 [INFO] status.json 갱신 완료
+2026-03-06 02:15:06,312 [INFO] status.json 갱신 완료
+2026-03-06 02:20:07,620 [INFO] status.json 갱신 완료
+2026-03-06 02:25:08,448 [INFO] status.json 갱신 완료
+2026-03-06 02:30:09,454 [INFO] status.json 갱신 완료
+2026-03-06 02:35:11,477 [INFO] status.json 갱신 완료
+2026-03-06 02:40:16,383 [INFO] status.json 갱신 완료
+2026-03-06 02:45:21,306 [INFO] status.json 갱신 완료
+2026-03-06 02:50:22,189 [INFO] status.json 갱신 완료
+2026-03-06 02:55:23,368 [INFO] status.json 갱신 완료
+2026-03-06 03:00:28,415 [INFO] status.json 갱신 완료
+2026-03-06 03:05:33,377 [INFO] status.json 갱신 완료
+2026-03-06 03:10:33,561 [INFO] status.json 갱신 완료
+2026-03-06 03:15:35,177 [INFO] status.json 갱신 완료
+2026-03-06 03:20:36,341 [INFO] status.json 갱신 완료
+2026-03-06 03:22:53,308 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.upbit.com', port=443) at 0x106ec2d50>, 'Connection to api.upbit.com timed out. (connect timeout=5)'))
+2026-03-06 03:23:28,325 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-06 03:24:03,331 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-06 03:25:38,446 [INFO] status.json 갱신 완료
+2026-03-06 03:30:38,451 [INFO] status.json 갱신 완료
+2026-03-06 03:35:38,687 [INFO] status.json 갱신 완료
+2026-03-06 03:40:38,824 [INFO] status.json 갱신 완료
+2026-03-06 03:45:39,057 [INFO] status.json 갱신 완료
+2026-03-06 03:50:39,381 [INFO] status.json 갱신 완료
+2026-03-06 03:55:39,563 [INFO] status.json 갱신 완료
+2026-03-06 04:00:39,579 [INFO] status.json 갱신 완료
+2026-03-06 04:05:39,613 [INFO] status.json 갱신 완료
+2026-03-06 04:10:39,633 [INFO] status.json 갱신 완료
+2026-03-06 04:15:44,609 [INFO] status.json 갱신 완료
+2026-03-06 04:20:44,677 [INFO] status.json 갱신 완료
+2026-03-06 04:25:49,703 [INFO] status.json 갱신 완료
+2026-03-06 04:30:54,751 [INFO] status.json 갱신 완료
+2026-03-06 04:35:59,807 [INFO] status.json 갱신 완료
+2026-03-06 04:41:04,846 [INFO] status.json 갱신 완료
+2026-03-06 04:46:04,850 [INFO] status.json 갱신 완료
+2026-03-06 04:51:09,930 [INFO] status.json 갱신 완료
+2026-03-06 04:56:14,998 [INFO] status.json 갱신 완료
+2026-03-06 05:01:20,059 [INFO] status.json 갱신 완료
+2026-03-06 05:06:20,427 [INFO] status.json 갱신 완료
+2026-03-06 05:11:20,466 [INFO] status.json 갱신 완료
+2026-03-06 05:16:25,462 [INFO] status.json 갱신 완료
+2026-03-06 05:21:30,521 [INFO] status.json 갱신 완료
+2026-03-06 05:26:35,576 [INFO] status.json 갱신 완료
+2026-03-06 05:31:35,672 [INFO] status.json 갱신 완료
+2026-03-06 05:36:35,686 [INFO] status.json 갱신 완료
+2026-03-06 05:41:35,691 [INFO] status.json 갱신 완료
+2026-03-06 05:46:35,704 [INFO] status.json 갱신 완료
+2026-03-06 05:51:40,725 [INFO] status.json 갱신 완료
+2026-03-06 05:56:45,797 [INFO] status.json 갱신 완료
+2026-03-06 06:01:46,779 [INFO] status.json 갱신 완료
+2026-03-06 06:06:47,223 [INFO] status.json 갱신 완료
+2026-03-06 06:11:47,625 [INFO] status.json 갱신 완료
+2026-03-06 06:16:47,904 [INFO] status.json 갱신 완료
+2026-03-06 06:21:47,990 [INFO] status.json 갱신 완료
+2026-03-06 06:26:48,061 [INFO] status.json 갱신 완료
+2026-03-06 06:31:48,197 [INFO] status.json 갱신 완료
+2026-03-06 06:36:48,205 [INFO] status.json 갱신 완료
+2026-03-06 06:41:48,237 [INFO] status.json 갱신 완료
+2026-03-06 06:46:48,251 [INFO] status.json 갱신 완료
+2026-03-06 06:51:53,330 [INFO] status.json 갱신 완료
+2026-03-06 06:56:53,360 [INFO] status.json 갱신 완료
+2026-03-06 07:01:53,387 [INFO] status.json 갱신 완료
+2026-03-06 07:06:53,463 [INFO] status.json 갱신 완료
+2026-03-06 07:11:53,541 [INFO] status.json 갱신 완료
+2026-03-06 07:16:53,544 [INFO] status.json 갱신 완료
+2026-03-06 07:21:53,933 [INFO] status.json 갱신 완료
+2026-03-06 07:26:54,029 [INFO] status.json 갱신 완료
+2026-03-06 07:31:54,381 [INFO] status.json 갱신 완료
+2026-03-06 07:36:55,142 [INFO] status.json 갱신 완료
+2026-03-06 07:41:55,801 [INFO] status.json 갱신 완료
+2026-03-06 07:46:57,358 [INFO] status.json 갱신 완료
+2026-03-06 07:51:59,286 [INFO] status.json 갱신 완료
+2026-03-06 07:57:01,894 [INFO] status.json 갱신 완료
+2026-03-06 08:02:04,591 [INFO] status.json 갱신 완료
+2026-03-06 08:07:06,122 [INFO] status.json 갱신 완료
+2026-03-06 08:12:07,072 [INFO] status.json 갱신 완료
+2026-03-06 08:17:08,557 [INFO] status.json 갱신 완료
+2026-03-06 08:22:09,545 [INFO] status.json 갱신 완료
+2026-03-06 08:27:10,761 [INFO] status.json 갱신 완료
+2026-03-06 08:36:28,090 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-06 09:43:20,654 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-06 09:45:59,795 [INFO] status.json 갱신 완료
+2026-03-06 09:54:50,004 [INFO] status.json 갱신 완료
+2026-03-06 09:59:51,462 [INFO] status.json 갱신 완료
+2026-03-06 10:04:52,867 [INFO] status.json 갱신 완료
+2026-03-06 10:09:55,093 [INFO] status.json 갱신 완료
+2026-03-06 10:14:57,184 [INFO] status.json 갱신 완료
+2026-03-06 10:20:00,095 [INFO] status.json 갱신 완료
+2026-03-06 10:25:03,258 [INFO] status.json 갱신 완료
+2026-03-06 10:27:21,228 [WARNING] [2026-03-06T10:27:21.228077] KRW-BTC 🔻 급락 -3.03% | 기준가: 106,665,000 → 현재가: 103,432,000
+2026-03-06 10:30:04,750 [INFO] status.json 갱신 완료
+2026-03-06 10:35:06,430 [INFO] status.json 갱신 완료
+2026-03-06 10:40:07,740 [INFO] status.json 갱신 완료
+2026-03-06 10:45:09,366 [INFO] status.json 갱신 완료
+2026-03-06 10:50:11,418 [INFO] status.json 갱신 완료
+2026-03-06 10:55:13,496 [INFO] status.json 갱신 완료
+2026-03-06 11:00:14,703 [INFO] status.json 갱신 완료
+2026-03-06 11:05:15,874 [INFO] status.json 갱신 완료
+2026-03-06 11:10:17,919 [INFO] status.json 갱신 완료
+2026-03-06 11:15:19,480 [INFO] status.json 갱신 완료
+2026-03-06 11:20:21,299 [INFO] status.json 갱신 완료
+2026-03-06 11:25:22,442 [INFO] status.json 갱신 완료
+2026-03-06 11:30:23,673 [INFO] status.json 갱신 완료
+2026-03-06 11:35:23,680 [INFO] status.json 갱신 완료
+2026-03-06 11:40:27,777 [INFO] status.json 갱신 완료
+2026-03-06 11:45:29,019 [INFO] status.json 갱신 완료
+2026-03-06 11:50:30,511 [INFO] status.json 갱신 완료
+2026-03-06 11:55:31,866 [INFO] status.json 갱신 완료
+2026-03-06 12:00:34,234 [INFO] status.json 갱신 완료
+2026-03-06 12:05:35,655 [INFO] status.json 갱신 완료
+2026-03-06 12:10:37,961 [INFO] status.json 갱신 완료
+2026-03-06 12:15:38,897 [INFO] status.json 갱신 완료
+2026-03-06 12:20:40,881 [INFO] status.json 갱신 완료
+2026-03-06 12:25:42,693 [INFO] status.json 갱신 완료
+2026-03-06 12:30:43,598 [INFO] status.json 갱신 완료
+2026-03-06 12:35:46,049 [INFO] status.json 갱신 완료
+2026-03-06 12:40:47,682 [INFO] status.json 갱신 완료
+2026-03-06 12:45:49,205 [INFO] status.json 갱신 완료
+2026-03-06 12:50:50,850 [INFO] status.json 갱신 완료
+2026-03-06 12:55:52,863 [INFO] status.json 갱신 완료
+2026-03-06 13:00:54,988 [INFO] status.json 갱신 완료
+2026-03-06 13:05:56,860 [INFO] status.json 갱신 완료
+2026-03-06 13:10:57,864 [INFO] status.json 갱신 완료
+2026-03-06 13:15:59,714 [INFO] status.json 갱신 완료
+2026-03-06 13:21:01,372 [INFO] status.json 갱신 완료
+2026-03-06 13:26:03,217 [INFO] status.json 갱신 완료
+2026-03-06 13:31:05,750 [INFO] status.json 갱신 완료
+2026-03-06 13:36:06,894 [INFO] status.json 갱신 완료
+2026-03-06 13:41:08,060 [INFO] status.json 갱신 완료
+2026-03-06 13:46:10,219 [INFO] status.json 갱신 완료
+2026-03-06 13:51:11,539 [INFO] status.json 갱신 완료
+2026-03-06 13:56:12,484 [INFO] status.json 갱신 완료
+2026-03-06 14:01:15,390 [INFO] status.json 갱신 완료
+2026-03-06 14:06:16,715 [INFO] status.json 갱신 완료
+2026-03-06 14:11:17,967 [INFO] status.json 갱신 완료
+2026-03-06 14:16:19,466 [INFO] status.json 갱신 완료
+2026-03-06 14:21:21,438 [INFO] status.json 갱신 완료
+2026-03-06 14:26:22,391 [INFO] status.json 갱신 완료
+2026-03-06 14:31:23,518 [INFO] status.json 갱신 완료
+2026-03-06 14:36:25,110 [INFO] status.json 갱신 완료
+2026-03-06 14:41:26,936 [INFO] status.json 갱신 완료
+2026-03-06 14:46:27,946 [INFO] status.json 갱신 완료
+2026-03-06 14:51:29,221 [INFO] status.json 갱신 완료
+2026-03-06 14:56:31,227 [INFO] status.json 갱신 완료
+2026-03-06 15:01:31,989 [INFO] status.json 갱신 완료
+2026-03-06 15:06:33,050 [INFO] status.json 갱신 완료
+2026-03-06 15:11:34,569 [INFO] status.json 갱신 완료
+2026-03-06 15:16:36,364 [INFO] status.json 갱신 완료
+2026-03-06 15:21:38,182 [INFO] status.json 갱신 완료
+2026-03-06 15:26:39,022 [INFO] status.json 갱신 완료
+2026-03-06 15:31:40,819 [INFO] status.json 갱신 완료
+2026-03-06 15:36:42,291 [INFO] status.json 갱신 완료
+2026-03-06 15:41:43,890 [INFO] status.json 갱신 완료
+2026-03-06 15:46:44,873 [INFO] status.json 갱신 완료
+2026-03-06 15:51:46,155 [INFO] status.json 갱신 완료
+2026-03-06 15:56:47,510 [INFO] status.json 갱신 완료
+2026-03-06 16:01:48,962 [INFO] status.json 갱신 완료
+2026-03-06 16:06:50,986 [INFO] status.json 갱신 완료
+2026-03-06 16:11:52,686 [INFO] status.json 갱신 완료
+2026-03-06 16:16:53,745 [INFO] status.json 갱신 완료
+2026-03-06 16:21:54,751 [INFO] status.json 갱신 완료
+2026-03-06 16:26:55,830 [INFO] status.json 갱신 완료
+2026-03-06 16:31:56,635 [INFO] status.json 갱신 완료
+2026-03-06 16:36:57,712 [INFO] status.json 갱신 완료
+2026-03-06 16:41:58,688 [INFO] status.json 갱신 완료
+2026-03-06 16:46:59,592 [INFO] status.json 갱신 완료
+2026-03-06 16:52:00,981 [INFO] status.json 갱신 완료
+2026-03-06 16:57:01,889 [INFO] status.json 갱신 완료
+2026-03-06 17:02:03,490 [INFO] status.json 갱신 완료
+2026-03-06 17:07:05,313 [INFO] status.json 갱신 완료
+2026-03-06 17:12:06,477 [INFO] status.json 갱신 완료
+2026-03-06 17:17:07,934 [INFO] status.json 갱신 완료
+2026-03-06 17:22:08,406 [INFO] status.json 갱신 완료
+2026-03-06 17:27:10,001 [INFO] status.json 갱신 완료
+2026-03-06 17:32:11,766 [INFO] status.json 갱신 완료
+2026-03-06 17:37:13,002 [INFO] status.json 갱신 완료
+2026-03-06 17:42:15,755 [INFO] status.json 갱신 완료
+2026-03-06 17:47:16,786 [INFO] status.json 갱신 완료
+2026-03-06 17:52:17,559 [INFO] status.json 갱신 완료
+2026-03-06 17:57:18,259 [INFO] status.json 갱신 완료
+2026-03-06 18:02:19,074 [INFO] status.json 갱신 완료
+2026-03-06 18:07:19,312 [INFO] status.json 갱신 완료
+2026-03-06 18:12:19,752 [INFO] status.json 갱신 완료
+2026-03-06 18:17:20,184 [INFO] status.json 갱신 완료
+2026-03-06 18:22:21,610 [INFO] status.json 갱신 완료
+2026-03-06 18:27:23,313 [INFO] status.json 갱신 완료
+2026-03-06 18:33:59,947 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NewConnectionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to establish a new connection: [Errno 51] Network is unreachable"))
+2026-03-06 18:34:34,967 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-06 18:38:25,547 [WARNING] [2026-03-06T18:38:25.521626] KRW-ETH 🔻 급락 -3.03% | 기준가: 3,107,000 → 현재가: 3,013,000
+2026-03-06 18:38:25,569 [INFO] status.json 갱신 완료
+2026-03-06 18:44:20,310 [INFO] status.json 갱신 완료
+2026-03-06 18:51:11,673 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-06 19:59:49,462 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-06 20:15:39,653 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-06 20:49:17,510 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-06 21:07:09,579 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-06 21:23:14,411 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-06 21:40:01,899 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-06 21:40:08,077 [INFO] status.json 갱신 완료
+2026-03-06 21:49:31,365 [INFO] status.json 갱신 완료
+2026-03-06 22:06:32,477 [INFO] status.json 갱신 완료
+2026-03-06 22:11:37,436 [INFO] status.json 갱신 완료
+2026-03-06 22:16:42,286 [INFO] status.json 갱신 완료
+2026-03-06 22:21:42,451 [INFO] status.json 갱신 완료
+2026-03-06 22:26:47,512 [INFO] status.json 갱신 완료
+2026-03-06 22:31:47,641 [INFO] status.json 갱신 완료
+2026-03-06 22:36:52,666 [INFO] status.json 갱신 완료
+2026-03-06 22:41:52,884 [INFO] status.json 갱신 완료
+2026-03-06 22:46:53,280 [INFO] status.json 갱신 완료
+2026-03-06 22:51:53,630 [INFO] status.json 갱신 완료
+2026-03-06 22:56:54,044 [INFO] status.json 갱신 완료
+2026-03-06 23:01:56,487 [INFO] status.json 갱신 완료
+2026-03-06 23:06:57,006 [INFO] status.json 갱신 완료
+2026-03-06 23:11:57,402 [INFO] status.json 갱신 완료
+2026-03-06 23:16:57,888 [INFO] status.json 갱신 완료
+2026-03-06 23:21:58,324 [INFO] status.json 갱신 완료
+2026-03-06 23:26:58,763 [INFO] status.json 갱신 완료
+2026-03-06 23:31:59,174 [INFO] status.json 갱신 완료
+2026-03-06 23:36:59,514 [INFO] status.json 갱신 완료
+2026-03-06 23:42:00,744 [INFO] status.json 갱신 완료
+2026-03-06 23:47:01,196 [INFO] status.json 갱신 완료
+2026-03-06 23:47:21,543 [WARNING] [2026-03-06T23:47:21.542145] KRW-XRP 🔻 급락 -3.00% | 기준가: 2,064 → 현재가: 2,002
+2026-03-06 23:52:01,775 [INFO] status.json 갱신 완료
+2026-03-06 23:57:02,124 [INFO] status.json 갱신 완료
+2026-03-06 23:58:18,529 [WARNING] [2026-03-06T23:58:18.528815] KRW-ETH 🔻 급락 -3.02% | 기준가: 3,013,000 → 현재가: 2,922,000
+2026-03-07 00:02:02,477 [INFO] status.json 갱신 완료
+2026-03-07 00:07:03,068 [INFO] status.json 갱신 완료
+2026-03-07 00:12:03,221 [INFO] status.json 갱신 완료
+2026-03-07 00:17:03,376 [INFO] status.json 갱신 완료
+2026-03-07 00:22:03,604 [INFO] status.json 갱신 완료
+2026-03-07 00:27:03,826 [INFO] status.json 갱신 완료
+2026-03-07 00:32:03,933 [INFO] status.json 갱신 완료
+2026-03-07 00:37:04,265 [INFO] status.json 갱신 완료
+2026-03-07 00:42:04,502 [INFO] status.json 갱신 완료
+2026-03-07 00:47:04,773 [INFO] status.json 갱신 완료
+2026-03-07 00:52:05,021 [INFO] status.json 갱신 완료
+2026-03-07 00:57:10,054 [INFO] status.json 갱신 완료
+2026-03-07 01:02:10,100 [INFO] status.json 갱신 완료
+2026-03-07 01:07:10,174 [INFO] status.json 갱신 완료
+2026-03-07 01:12:10,620 [INFO] status.json 갱신 완료
+2026-03-07 01:17:11,305 [INFO] status.json 갱신 완료
+2026-03-07 01:22:12,564 [INFO] status.json 갱신 완료
+2026-03-07 01:27:13,192 [INFO] status.json 갱신 완료
+2026-03-07 01:32:14,318 [INFO] status.json 갱신 완료
+2026-03-07 01:37:22,460 [INFO] status.json 갱신 완료
+2026-03-07 15:41:22,329 [WARNING] [2026-03-07T15:41:22.328164] KRW-BTC 🔻 급락 -3.22% | 기준가: 103,432,000 → 현재가: 100,100,000
+2026-03-07 15:41:22,330 [INFO] status.json 갱신 완료
+2026-03-07 15:46:25,656 [INFO] status.json 갱신 완료
+2026-03-07 15:51:00,313 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NewConnectionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to establish a new connection: [Errno 51] Network is unreachable"))
+2026-03-07 15:51:05,333 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NewConnectionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to establish a new connection: [Errno 51] Network is unreachable"))
+2026-03-07 15:51:10,432 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NewConnectionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to establish a new connection: [Errno 51] Network is unreachable"))
+2026-03-07 15:51:45,444 [ERROR] API 조회 실패: HTTPSConnectionPool(host='api.upbit.com', port=443): Max retries exceeded with url: /v1/ticker?markets=KRW-BTC%2CKRW-ETH%2CKRW-XRP (Caused by NameResolutionError("HTTPSConnection(host='api.upbit.com', port=443): Failed to resolve 'api.upbit.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-07 15:51:50,687 [INFO] status.json 갱신 완료
+2026-03-07 15:56:51,134 [INFO] status.json 갱신 완료
+2026-03-07 16:01:55,798 [INFO] status.json 갱신 완료
+2026-03-07 16:06:55,885 [INFO] status.json 갱신 완료
+2026-03-07 16:11:56,031 [INFO] status.json 갱신 완료
+2026-03-07 16:17:00,975 [INFO] status.json 갱신 완료
+2026-03-07 16:22:06,067 [INFO] status.json 갱신 완료
+2026-03-07 16:27:06,356 [INFO] status.json 갱신 완료
+2026-03-07 16:32:06,457 [INFO] status.json 갱신 완료
+2026-03-07 16:37:06,887 [INFO] status.json 갱신 완료
+2026-03-07 16:42:07,402 [INFO] status.json 갱신 완료
+2026-03-07 16:47:07,721 [INFO] status.json 갱신 완료
+2026-03-07 16:52:07,960 [INFO] status.json 갱신 완료
+2026-03-07 16:57:08,133 [INFO] status.json 갱신 완료
+2026-03-07 17:02:08,353 [INFO] status.json 갱신 완료
+2026-03-07 17:07:08,619 [INFO] status.json 갱신 완료
+2026-03-07 17:12:09,004 [INFO] status.json 갱신 완료
+2026-03-07 17:17:09,347 [INFO] status.json 갱신 완료
+2026-03-07 17:22:09,644 [INFO] status.json 갱신 완료
+2026-03-07 17:27:10,015 [INFO] status.json 갱신 완료
+2026-03-07 17:32:10,361 [INFO] status.json 갱신 완료
+2026-03-07 17:37:10,776 [INFO] status.json 갱신 완료
+2026-03-07 17:42:11,072 [INFO] status.json 갱신 완료
+2026-03-07 17:47:11,341 [INFO] status.json 갱신 완료
+2026-03-07 17:52:11,674 [INFO] status.json 갱신 완료
+2026-03-07 17:57:12,032 [INFO] status.json 갱신 완료
+2026-03-07 18:02:12,363 [INFO] status.json 갱신 완료
+2026-03-07 18:07:12,713 [INFO] status.json 갱신 완료
+2026-03-07 18:12:13,190 [INFO] status.json 갱신 완료
+2026-03-07 18:17:13,458 [INFO] status.json 갱신 완료
+2026-03-07 18:22:13,847 [INFO] status.json 갱신 완료
+2026-03-07 18:27:14,253 [INFO] status.json 갱신 완료
+2026-03-07 18:32:15,734 [INFO] status.json 갱신 완료
+2026-03-07 18:37:16,089 [INFO] status.json 갱신 완료
+2026-03-07 18:42:16,468 [INFO] status.json 갱신 완료
+2026-03-07 18:47:16,914 [INFO] status.json 갱신 완료
+2026-03-07 18:52:17,360 [INFO] status.json 갱신 완료
+2026-03-07 18:57:17,774 [INFO] status.json 갱신 완료
+2026-03-07 19:02:18,201 [INFO] status.json 갱신 완료
+2026-03-07 19:07:18,646 [INFO] status.json 갱신 완료
+2026-03-07 19:12:19,362 [INFO] status.json 갱신 완료
+2026-03-07 19:17:20,208 [INFO] status.json 갱신 완료
+2026-03-07 19:22:20,927 [INFO] status.json 갱신 완료
+2026-03-07 19:27:21,638 [INFO] status.json 갱신 완료
+2026-03-07 19:32:22,085 [INFO] status.json 갱신 완료
+2026-03-07 19:37:22,301 [INFO] status.json 갱신 완료
+2026-03-07 19:42:25,485 [INFO] status.json 갱신 완료
+2026-03-07 19:47:26,293 [INFO] status.json 갱신 완료
+2026-03-07 19:52:27,298 [INFO] status.json 갱신 완료
+2026-03-07 19:57:29,072 [INFO] status.json 갱신 완료
+2026-03-07 20:02:29,976 [INFO] status.json 갱신 완료
+2026-03-07 20:07:33,241 [INFO] status.json 갱신 완료
+2026-03-07 20:12:34,107 [INFO] status.json 갱신 완료
+2026-03-07 20:17:35,408 [INFO] status.json 갱신 완료
+2026-03-07 20:22:36,276 [INFO] status.json 갱신 완료
+2026-03-07 20:27:37,339 [INFO] status.json 갱신 완료
+2026-03-07 20:32:38,405 [INFO] status.json 갱신 완료
+2026-03-07 20:37:40,210 [INFO] status.json 갱신 완료
+2026-03-07 20:42:41,233 [INFO] status.json 갱신 완료
+2026-03-07 20:47:42,170 [INFO] status.json 갱신 완료
+2026-03-07 20:52:43,155 [INFO] status.json 갱신 완료
+2026-03-07 20:57:44,171 [INFO] status.json 갱신 완료
+2026-03-07 21:02:45,921 [INFO] status.json 갱신 완료
+2026-03-07 21:07:47,265 [INFO] status.json 갱신 완료
+2026-03-07 21:12:47,959 [INFO] status.json 갱신 완료
+2026-03-07 21:17:48,216 [INFO] status.json 갱신 완료
+2026-03-07 21:22:48,989 [INFO] status.json 갱신 완료
+2026-03-07 21:27:50,151 [INFO] status.json 갱신 완료
+2026-03-07 21:32:50,569 [INFO] status.json 갱신 완료
+2026-03-07 21:37:51,084 [INFO] status.json 갱신 완료
+2026-03-07 21:42:52,128 [INFO] status.json 갱신 완료
+2026-03-07 21:47:52,675 [INFO] status.json 갱신 완료
+2026-03-07 21:52:53,390 [INFO] status.json 갱신 완료
+2026-03-07 21:57:55,296 [INFO] status.json 갱신 완료
+2026-03-07 22:02:55,662 [INFO] status.json 갱신 완료
+2026-03-07 22:07:56,559 [INFO] status.json 갱신 완료
+2026-03-07 22:12:57,204 [INFO] status.json 갱신 완료
+2026-03-07 22:17:57,619 [INFO] status.json 갱신 완료
+2026-03-07 22:22:57,960 [INFO] status.json 갱신 완료
+2026-03-07 22:27:58,755 [INFO] status.json 갱신 완료
+2026-03-07 22:32:59,661 [INFO] status.json 갱신 완료
+2026-03-07 22:38:00,597 [INFO] status.json 갱신 완료
+2026-03-07 22:43:01,630 [INFO] status.json 갱신 완료
+2026-03-07 22:48:02,435 [INFO] status.json 갱신 완료
+2026-03-07 22:53:03,182 [INFO] status.json 갱신 완료
+2026-03-07 22:58:04,675 [INFO] status.json 갱신 완료
+2026-03-07 23:03:05,703 [INFO] status.json 갱신 완료
+2026-03-07 23:08:07,607 [INFO] status.json 갱신 완료
+2026-03-07 23:13:09,003 [INFO] status.json 갱신 완료
+2026-03-07 23:18:09,956 [INFO] status.json 갱신 완료
+2026-03-07 23:23:10,765 [INFO] status.json 갱신 완료
+2026-03-07 23:28:11,649 [INFO] status.json 갱신 완료
+2026-03-07 23:33:12,927 [INFO] status.json 갱신 완료
+2026-03-07 23:38:13,983 [INFO] status.json 갱신 완료
+2026-03-07 23:43:14,991 [INFO] status.json 갱신 완료
+2026-03-07 23:48:16,046 [INFO] status.json 갱신 완료
+2026-03-07 23:53:17,241 [INFO] status.json 갱신 완료
+2026-03-07 23:58:18,346 [INFO] status.json 갱신 완료
+2026-03-08 00:03:18,646 [INFO] status.json 갱신 완료
+2026-03-08 00:08:18,829 [INFO] status.json 갱신 완료
+2026-03-08 00:13:23,335 [INFO] status.json 갱신 완료
+2026-03-08 00:18:28,328 [INFO] status.json 갱신 완료
+2026-03-08 00:23:32,996 [INFO] status.json 갱신 완료
+2026-03-08 00:28:38,094 [INFO] status.json 갱신 완료
+2026-03-08 00:33:38,214 [INFO] status.json 갱신 완료
+2026-03-08 00:38:38,465 [INFO] status.json 갱신 완료
+2026-03-08 00:43:43,349 [INFO] status.json 갱신 완료
+2026-03-08 00:48:44,647 [INFO] status.json 갱신 완료
+2026-03-08 00:53:45,370 [INFO] status.json 갱신 완료
+2026-03-08 00:58:50,338 [INFO] status.json 갱신 완료
+2026-03-08 01:03:50,501 [INFO] status.json 갱신 완료
+2026-03-08 01:08:55,205 [INFO] status.json 갱신 완료
+2026-03-08 01:13:59,540 [INFO] status.json 갱신 완료
+2026-03-08 01:19:03,821 [INFO] status.json 갱신 완료
+2026-03-08 01:24:07,819 [INFO] status.json 갱신 완료

@@ -1,0 +1,91 @@
+{
+  "name": "Crypto Morning Brief",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "triggerAtHour": 22,
+              "triggerAtMinute": 30
+            }
+          ]
+        }
+      },
+      "id": "schedule-trigger",
+      "name": "Schedule Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [0, 0]
+    },
+    {
+      "parameters": {
+        "resource": "command",
+        "operation": "execute",
+        "command": "security unlock-keychain -p \"gihun0324@\" /Users/kownkihoon/Library/Keychains/login.keychain-db && /Users/kownkihoon/.local/bin/claude --dangerously-skip-permissions -p \"/morning-brief\"",
+        "cwd": "/Users/kownkihoon/Documents/0.Project/auto-btc",
+        "timeout": 600
+      },
+      "id": "ssh-claude",
+      "name": "Execute Claude",
+      "type": "n8n-nodes-base.ssh",
+      "typeVersion": 1,
+      "position": [300, 0],
+      "credentials": {
+        "sshPassword": {
+          "id": "2",
+          "name": "SSH Localhost"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "message",
+        "operation": "sendMessage",
+        "chatId": "8459235461",
+        "text": "={{ $json.stdout || $json.stderr || 'No output' }}",
+        "additionalFields": {
+          "appendAttribution": false
+        }
+      },
+      "id": "send-telegram",
+      "name": "Send to Telegram",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [600, 0],
+      "credentials": {
+        "telegramApi": {
+          "id": "crypto-bot",
+          "name": "Crypto Telegram Bot"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Execute Claude",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Execute Claude": {
+      "main": [
+        [
+          {
+            "node": "Send to Telegram",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

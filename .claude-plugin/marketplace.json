@@ -26,7 +26,8 @@
         "./commands/auto-trade.md",
         "./commands/daily-report.md",
         "./commands/risk-overview.md",
-        "./commands/team-trade.md"
+        "./commands/team-trade.md",
+        "./commands/morning-brief.md"
       ],
       "agents": [
         "./agents/analyst.md",
